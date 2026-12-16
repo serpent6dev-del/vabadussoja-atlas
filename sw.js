@@ -1,5 +1,5 @@
-// Vabadussõja atlas service worker — build 209a1d03b5
-const MINE = 'vsa-', CACHE = MINE + '209a1d03b5';
+// Vabadussõja atlas service worker — build 8680d2768b
+const MINE = 'vsa-', CACHE = MINE + '8680d2768b';
 const FILES = ["./","./index.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 // delete the old copies of this game only: another game on the same web origin has its own

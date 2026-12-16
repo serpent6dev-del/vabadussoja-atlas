@@ -678,7 +678,7 @@ button{font-family:var(--font);color:var(--ink);cursor:pointer}
   <div id="scr-vs-peace" class="screen hidden"><div id="pc-bg" aria-hidden="true"></div><div id="vs-peace"></div></div>
   <div id="scr-about" class="screen modal hidden"><div class="panel box" id="about-box"></div></div>
 </div>
-<script>window.WSZ_BUILD = {"game":"atlas","test":false,"stamp":"2026-12-16 21:25","contact":"serpent6dev@gmail.com"};</script>
+<script>window.WSZ_BUILD = {"game":"atlas","test":false,"stamp":"2026-12-16 21:49","contact":"serpent6dev@gmail.com"};</script>
 <script>/* src/product.js */
 'use strict';
 /* The two games of this repository (DEC-072): one engine, two products.
@@ -19182,7 +19182,7 @@ window.WSZ.VS_PEACE_IMG = {
   addEventListener('appinstalled', function () { ev = null; b.style.display = 'none'; });
   b.addEventListener('click', function () { if (!ev) return; ev.prompt(); ev.userChoice.finally(function () { ev = null; b.style.display = 'none'; }); });
   // an installed app can stay in memory for days: look for a newer build and offer it on the main menu (never in a battle)
-  var BUILD = '209a1d03b5', upd = null, u = document.getElementById('pwa-update');
+  var BUILD = '8680d2768b', upd = null, u = document.getElementById('pwa-update');
   function check() {
     fetch('version.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
       if (v && v.build && v.build !== BUILD) upd = v.build;
